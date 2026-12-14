@@ -11,6 +11,8 @@ An educational memory analysis tool, designed to inspect Luau security bits.
 (xeno is detected 🤭)
 
 <img width="633" height="110" alt="image" src="https://github.com/user-attachments/assets/9275aa7a-350a-4677-8532-e19df972ad8b" />
+
+**This only reads 3 out of ~12 violations that exist, I can not locate the other ones unfortunately**
   
 Educational purposes only, author is not responsible for any consequences.
 
