@@ -2,7 +2,7 @@
 
 An educational memory analysis tool, designed to inspect Luau security bits.
 
-# Updated to version-dd5930ab197f4590 (latest)
+# Not updated to version-c1f9d027352b4852 (latest)
 
 **Works fine, uhhhhhhhhhhh, can be slow, lazy to change or sum shi developers say when they're out of excuses**
 
