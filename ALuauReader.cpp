@@ -13,7 +13,7 @@ namespace off {
     constexpr uintptr_t actor_state = 0x758; // FrameRateManager
     constexpr uintptr_t l_global = 0x20; // FrameRateManager
     constexpr uintptr_t registry_free = 0x630; // FrameRateManager
-    constexpr uintptr_t script_context_vtable = 0x7566098; // RBX::ScriptContext::`vftable' (3rd)
+    constexpr uintptr_t script_context_vtable = 0x7566060; // RBX::ScriptContext::`vftable' (first)
 }
 
 // uhm, im lazy to auto find offsets runtime :freezing_face:, so ill just drop em every build or sum
