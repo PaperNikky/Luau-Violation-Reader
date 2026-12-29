@@ -123,6 +123,14 @@ as you can see there's three of em, to find the thing that we need you need to i
 
 the correct one will have two sub_ above  dq offset const RBX::ScriptContext::`RTTI Complete Object Locator'
 
+and in the correct one you have to take the dq offset sub_
+
+```asm
+.rdata:0000000007568130 const RBX::ScriptContext::`vftable' dq offset sub_2016880
+```
+
+so take sub_2016880 
+
 wrong one will look like this
 
 ```asm
