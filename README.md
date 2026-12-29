@@ -2,7 +2,7 @@
 
 An educational memory analysis tool, designed to inspect Luau security bits.
 
-# Updated to version-52ce6b53b208434f (latest)
+# Updated to version-dad5a61e875c45b3f (latest)
 
 **🎄 Taking a Christmas break. I'll be skipping the next Roblox build and resuming updates with the following one.**
 
